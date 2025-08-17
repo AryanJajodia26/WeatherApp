@@ -1,0 +1,78 @@
+*{
+    
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, bg {
+    height: 100%;
+}
+body{
+    height: 100%;
+    background-color: rgb(199, 194, 194);
+    display: flex;
+    justify-content: center; 
+    align-items: center;   
+}
+
+#total{
+    background: linear-gradient(
+    35deg,
+    rgba(0, 0, 0, 0.1),
+);
+
+    width: 40vw;
+    height: 90vh;
+    border-radius: 4vh;
+    text-align: center;
+    padding:10px;
+    margin-left: 28vw;
+    margin-bottom: 5vh;
+    border: 2px solid rgba(33, 33, 33, 0.9); /* White border, 90% visible */
+border-radius: 10px; /* Optional rounded corners */
+
+}
+
+#icon{
+    width : 20vh;
+    height: 20vh;
+    border-radius: 50%;
+}
+#heading{
+    color: rgb(29, 29, 30);
+    font-size: 6vh;
+}
+
+
+#city{
+    color: #171717;
+    font-size: 25px;
+    margin-top: 1vh;
+    border-radius: 10px;
+    margin-left:2vw;
+}
+
+#search{
+    border-radius:100px;
+} 
+
+#weather{
+    color: #090909;
+    font-size: 20px;
+    margin-top: 2.5vh;
+    border-radius: 10px;
+    margin-left:2vw;
+}
+
+#bottom{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top:3vh;
+    font-size: 18px;
+    font-weight: 700;
+}
+#search1{
+    margin-top: 5vh;
+    
+}
